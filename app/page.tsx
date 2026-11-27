@@ -75,6 +75,14 @@ export default function Home() {
 
   const projects = [
     {
+      title: "Lamongan Supplier — AI Stock & Transaction Management System",
+      client: "Lamongan Fish Supplier Business",
+      description: "Aplikasi manajemen stok dan rekapitulasi pembelian ikan untuk supplier di Lamongan. Dilengkapi fitur AI-powered natural language parser (Google Gemini) untuk mencatat pembelian secara instan dari teks percakapan, manajemen master ikan, pencatatan transaksi kasir, serta integrasi Bot Telegram.",
+      tech: ["Node.js", "Express.js", "Sequelize", "MySQL", "Google Gemini AI", "React Native (Mobile)", "Telegram Bot API"],
+      category: "Full Stack & AI Application",
+      link: "https://github.com/wahyuex/aplikasi-supplier"
+    },
+    {
       title: "Wangsa City Official Website & Company Profile",
       client: "PT Bumi Rejo Abadi",
       description: "Website official property company profile untuk perumahan Wangsa City di Wringinanom, Gresik. Dilengkapi galeri properti interaktif, informasi cluster (Royale & Imperiale), formulir download brosur, peta lokasi strategis, serta integrasi tombol konsultasi WhatsApp.",
