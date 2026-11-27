@@ -80,7 +80,10 @@ export default function Home() {
       description: "Aplikasi manajemen stok dan rekapitulasi pembelian ikan untuk supplier di Lamongan. Dilengkapi fitur AI-powered natural language parser (Google Gemini) untuk mencatat pembelian secara instan dari teks percakapan, manajemen master ikan, pencatatan transaksi kasir, serta integrasi Bot Telegram.",
       tech: ["Node.js", "Express.js", "Sequelize", "MySQL", "Google Gemini AI", "React Native (Mobile)", "Telegram Bot API"],
       category: "Full Stack & AI Application",
-      link: "https://github.com/wahyuex/aplikasi-supplier"
+      link: "https://github.com/wahyuex/aplikasi-supplier",
+      images: [
+        "/lamongan-supplier-app.jpg"
+      ]
     },
     {
       title: "Wangsa City Official Website & Company Profile",
