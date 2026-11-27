@@ -1,9 +1,9 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { 
-  Code2, Briefcase, GraduationCap, Award, Mail, Phone, MapPin, 
-  ExternalLink, Calendar, ChevronRight, Menu, X, 
+import {
+  Code2, Briefcase, GraduationCap, Award, Mail, Phone, MapPin,
+  ExternalLink, Calendar, ChevronRight, Menu, X,
   Terminal, Server, Database, Cpu, Sparkles, CheckCircle2, Globe
 } from 'lucide-react';
 
@@ -45,8 +45,7 @@ export default function Home() {
       tags: ["Node.js", "React.js", "MongoDB", "Express.js", "Double-Entry Accounting"],
       type: "Work Experience",
       images: [
-        "/team-royaltanjung-1.jpg",
-        "/team-royaltanjung-2.jpg"
+        "/team-royaltanjung-2.jpg",
       ]
     },
     {
@@ -57,8 +56,6 @@ export default function Home() {
       tags: ["Web Development", "Company Profile", "Sales Recapitulation", "Video Editing", "Marketing Ads"],
       type: "Work Experience",
       images: [
-        "/royal-tanjung-app.jpg",
-        "/royal-tanjung-app-2.jpg",
         "/team-bumirejo.jpg",
         "/team-bumirejo-2.jpg"
       ]
@@ -69,7 +66,10 @@ export default function Home() {
       period: "Feb 2024 - Aug 2024",
       description: "Mengembangkan aplikasi RMA (Return Merchandise Authorization) untuk proses return produk DWP sebagai Backend Developer. Bertanggung jawab penuh dalam perancangan arsitektur backend, pengembangan REST API, pengelolaan database PostgreSQL, serta kontainerisasi menggunakan Docker.",
       tags: ["Laravel", "REST API", "PostgreSQL", "Docker", "Backend Architecture"],
-      type: "Internship"
+      type: "Internship",
+      images: [
+        "/team-dwp.jpg",
+      ]
     }
   ];
 
@@ -82,12 +82,8 @@ export default function Home() {
       category: "Company Profile",
       link: "https://wangsacity.com",
       images: [
-        "/royal-tanjung-app.jpg",
-        "https://wangsacity.com/assets/img/gallery-1.webp",
-        "https://wangsacity.com/assets/img/gallery-2.webp",
-        "https://wangsacity.com/assets/img/gallery-3.webp",
-        "/team-bumirejo.jpg",
-        "/team-bumirejo-2.jpg"
+        "/company-profile-app.jpg",
+
       ]
     },
     {
@@ -98,10 +94,7 @@ export default function Home() {
       category: "Sales Analytics & AI",
       link: "https://rekap-ai.wangsacity.com",
       images: [
-        "/royal-tanjung-app-2.jpg",
-        "https://wangsacity.com/assets/img/gallery-4.webp",
-        "https://wangsacity.com/assets/img/gallery-5.webp",
-        "https://wangsacity.com/assets/img/gallery-6.webp"
+        "/rekap-ai-app-2.jpg",
       ]
     },
     {
@@ -113,12 +106,12 @@ export default function Home() {
       link: "https://github.com/wahyuex"
     },
     {
-      title: "Mobile Attendance System (Sistem Absensi)",
+      title: "sikeang (Sistem Absensi)",
       client: "Coder Organization / Telkom University Surabaya",
-      description: "Aplikasi mobile absensi berbasis Android yang terintegrasi dengan backend untuk pencatatan kehadiran mahasiswa/karyawan secara akurat dan real-time.",
+      description: "Aplikasi mobile absensi berbasis Android yang terintegrasi dengan backend untuk pencatatan kehadiran anggota organisasi secara akurat dan real-time.",
       tech: ["Android", "API Integration", "Database Management"],
       category: "Mobile Application",
-      link: "https://github.com/wahyuex"
+      link: "https://github.com/wahyuex/sikeang-coder-android"
     }
   ];
 
@@ -145,9 +138,8 @@ export default function Home() {
       <div className="absolute bottom-1/4 left-1/3 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none" />
 
       {/* Navbar */}
-      <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-slate-900/80 backdrop-blur-md border-b border-slate-800 shadow-lg shadow-black/20' : 'bg-transparent'
-      }`}>
+      <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-slate-900/80 backdrop-blur-md border-b border-slate-800 shadow-lg shadow-black/20' : 'bg-transparent'
+        }`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           <a href="#" className="flex items-center gap-2 group">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-cyan-500/30 group-hover:scale-105 transition-transform">
@@ -169,17 +161,17 @@ export default function Home() {
           </nav>
 
           <div className="hidden md:flex items-center gap-4">
-            <a 
-              href="https://github.com/wahyuex" 
-              target="_blank" 
+            <a
+              href="https://github.com/wahyuex"
+              target="_blank"
               rel="noopener noreferrer"
               className="p-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-cyan-500/50 hover:bg-slate-800 text-slate-300 hover:text-cyan-400 transition-all flex items-center gap-2 text-sm font-medium"
               title="GitHub Profile"
             >
               <Globe className="w-4 h-4" /> GitHub
             </a>
-            <a 
-              href="#contact" 
+            <a
+              href="#contact"
               className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-medium text-sm shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-2"
             >
               <Mail className="w-4 h-4" /> Hubungi Saya
@@ -187,7 +179,7 @@ export default function Home() {
           </div>
 
           {/* Mobile Menu Button */}
-          <button 
+          <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="md:hidden p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white"
           >
@@ -198,43 +190,43 @@ export default function Home() {
         {/* Mobile Dropdown */}
         {mobileMenuOpen && (
           <div className="md:hidden absolute top-20 left-0 right-0 bg-slate-900/95 backdrop-blur-xl border-b border-slate-800 p-6 flex flex-col gap-4 shadow-2xl animate-in slide-in-from-top-4">
-            <a 
-              href="#about" 
+            <a
+              href="#about"
               onClick={() => setMobileMenuOpen(false)}
               className="text-slate-300 hover:text-cyan-400 font-medium py-2"
             >
               Tentang
             </a>
-            <a 
-              href="#experience" 
+            <a
+              href="#experience"
               onClick={() => setMobileMenuOpen(false)}
               className="text-slate-300 hover:text-cyan-400 font-medium py-2"
             >
               Pengalaman
             </a>
-            <a 
-              href="#skills" 
+            <a
+              href="#skills"
               onClick={() => setMobileMenuOpen(false)}
               className="text-slate-300 hover:text-cyan-400 font-medium py-2"
             >
               Keahlian
             </a>
-            <a 
-              href="#projects" 
+            <a
+              href="#projects"
               onClick={() => setMobileMenuOpen(false)}
               className="text-slate-300 hover:text-cyan-400 font-medium py-2"
             >
               Projek
             </a>
-            <a 
-              href="#education" 
+            <a
+              href="#education"
               onClick={() => setMobileMenuOpen(false)}
               className="text-slate-300 hover:text-cyan-400 font-medium py-2"
             >
               Pendidikan
             </a>
-            <a 
-              href="#contact" 
+            <a
+              href="#contact"
               onClick={() => setMobileMenuOpen(false)}
               className="text-slate-300 hover:text-cyan-400 font-medium py-2"
             >
@@ -242,9 +234,9 @@ export default function Home() {
             </a>
             <div className="pt-4 border-t border-slate-800 flex items-center justify-between">
               <span className="text-sm text-slate-400">Sosial & GitHub</span>
-              <a 
-                href="https://github.com/wahyuex" 
-                target="_blank" 
+              <a
+                href="https://github.com/wahyuex"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 rounded-lg bg-slate-800 text-slate-300 flex items-center gap-2 text-sm"
               >
@@ -270,14 +262,14 @@ export default function Home() {
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4">
-          <a 
-            href="#projects" 
+          <a
+            href="#projects"
             className="px-8 py-4 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-semibold shadow-xl shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-2"
           >
             Lihat Projek <ChevronRight className="w-5 h-5" />
           </a>
-          <a 
-            href="#contact" 
+          <a
+            href="#contact"
             className="px-8 py-4 rounded-2xl bg-slate-900 border border-slate-800 hover:border-slate-700 hover:bg-slate-800/80 text-slate-200 font-semibold transition-all flex items-center gap-2"
           >
             <Mail className="w-5 h-5 text-cyan-400" /> Hubungi Saya
@@ -322,7 +314,7 @@ export default function Home() {
       <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
         <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-slate-900/90 via-slate-900/50 to-slate-950 border border-slate-800 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-cyan-500/5 rounded-full blur-3xl pointer-events-none" />
-          
+
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-cyan-500/10 text-cyan-400 text-xs font-semibold uppercase tracking-wider mb-4">
               Tentang Saya
@@ -365,16 +357,16 @@ export default function Home() {
           {experiences.map((exp, idx) => (
             <div key={idx} className="p-8 rounded-3xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between relative group">
               <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500/5 rounded-full blur-2xl group-hover:bg-cyan-500/10 transition-colors" />
-              
+
               <div>
                 {exp.images && exp.images.length > 0 && (
                   <div className="mb-6 grid grid-cols-2 gap-3">
                     {exp.images.map((img, imgIdx) => (
                       <div key={imgIdx} className="rounded-2xl overflow-hidden border border-slate-800 aspect-video bg-slate-950 relative">
-                        <img 
-                          src={img} 
-                          alt={`${exp.company} documentation ${imgIdx + 1}`} 
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+                        <img
+                          src={img}
+                          alt={`${exp.company} documentation ${imgIdx + 1}`}
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         />
                       </div>
                     ))}
@@ -455,10 +447,10 @@ export default function Home() {
               <div>
                 {project.images && project.images.length > 0 && (
                   <div className="mb-4 rounded-2xl overflow-hidden border border-slate-800 aspect-video bg-slate-950 relative">
-                    <img 
-                      src={project.images[0]} 
-                      alt={project.title} 
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+                    <img
+                      src={project.images[0]}
+                      alt={project.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
                 )}
@@ -467,9 +459,9 @@ export default function Home() {
                   <span className="px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 text-xs font-semibold">
                     {project.category}
                   </span>
-                  <a 
-                    href={project.link} 
-                    target="_blank" 
+                  <a
+                    href={project.link}
+                    target="_blank"
                     rel="noopener noreferrer"
                     className="p-2 rounded-xl bg-slate-800 text-slate-300 hover:text-cyan-400 hover:bg-slate-700 transition-all"
                   >
@@ -571,13 +563,13 @@ export default function Home() {
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4 mb-10">
-              <a 
+              <a
                 href="mailto:rochmatwahy@gmail.com"
                 className="px-6 py-3.5 rounded-2xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition-all flex items-center gap-2 shadow-lg shadow-cyan-500/25"
               >
                 <Mail className="w-4 h-4" /> rochmatwahy@gmail.com
               </a>
-              <a 
+              <a
                 href="tel:+6287853172660"
                 className="px-6 py-3.5 rounded-2xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-sm transition-all flex items-center gap-2 border border-slate-700"
               >
@@ -586,9 +578,9 @@ export default function Home() {
             </div>
 
             <div className="flex items-center justify-center gap-4 pt-6 border-t border-slate-800/80">
-              <a 
-                href="https://github.com/wahyuex" 
-                target="_blank" 
+              <a
+                href="https://github.com/wahyuex"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 rounded-xl bg-slate-800/80 hover:bg-slate-800 text-slate-300 hover:text-cyan-400 transition-all flex items-center gap-2 text-sm font-medium"
               >
