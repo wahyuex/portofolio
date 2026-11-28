@@ -38,6 +38,14 @@ export default function Home() {
 
   const experiences = [
     {
+      title: "Home Server & Self-Hosting Infrastructure",
+      role: "Infrastructure & DevOps",
+      period: "2024 - Present",
+      description: "Membangun dan mengelola home server mandiri untuk kebutuhan deployment aplikasi, database, containerization (Docker), serta reverse proxy dengan Cloudflare Tunnel guna memastikan layanan server pribadi berjalan 24/7 dengan aman dan efisien.",
+      tags: ["Linux", "Docker", "Cloudflare Tunnel", "Self-Hosting", "DevOps"],
+      type: "Personal Project & Infrastructure"
+    },
+    {
       company: "CV Royal Tanjung",
       role: "Pengembang Full Stack",
       period: "Okt 2024 - Mei 2025",
@@ -56,8 +64,7 @@ export default function Home() {
       tags: ["Web Development", "Company Profile", "Sales Recapitulation", "Video Editing", "Marketing Ads"],
       type: "Work Experience",
       images: [
-        "/team-bumirejo.jpg",
-        "/team-bumirejo-2.jpg"
+        "/team-bumirejo.jpg"
       ]
     },
     {
