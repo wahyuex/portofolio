@@ -267,6 +267,18 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative pt-36 pb-20 md:pt-44 md:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full flex flex-col items-center text-center">
+        {/* Profile Photo */}
+        <div className="mb-8 relative group">
+          <div className="absolute -inset-1 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-3xl blur-lg opacity-50 group-hover:opacity-75 transition duration-500"></div>
+          <div className="relative w-36 h-36 sm:w-44 sm:h-44 rounded-2xl overflow-hidden border-2 border-slate-700 bg-slate-900 shadow-2xl">
+            <img
+              src="/profile-photo.jpg"
+              alt="Rochmat Wahyu"
+              className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+        </div>
+
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-sm font-medium mb-8 shadow-inner animate-pulse">
           <Sparkles className="w-4 h-4" /> Full Stack Developer & Information Systems Graduate
         </div>
