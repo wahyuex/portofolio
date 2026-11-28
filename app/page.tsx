@@ -82,6 +82,14 @@ export default function Home() {
 
   const projects = [
     {
+      title: "QA Testing & Test Automation Dashboard",
+      client: "Quality Assurance & Software Testing Projects",
+      description: "Dashboard QA komprehensif untuk manajemen test case, pelacakan bug/defect secara real-time, otomatisasi pengujian perangkat lunak, serta analitik metrik kualitas code coverage dan laporan eksekusi test suite.",
+      tech: ["React", "Vite", "Tailwind CSS", "TypeScript", "Test Automation", "QA Metrics"],
+      category: "Software Testing & Quality Assurance",
+      link: "https://github.com/wahyuex"
+    },
+    {
       title: "Lamongan Supplier — AI Stock & Transaction Management System",
       client: "Lamongan Fish Supplier Business",
       description: "Aplikasi manajemen stok dan rekapitulasi pembelian ikan untuk supplier di Lamongan. Dilengkapi fitur AI-powered natural language parser (Google Gemini) untuk mencatat pembelian secara instan dari teks percakapan, manajemen master ikan, pencatatan transaksi kasir, serta integrasi Bot Telegram.",
@@ -90,18 +98,6 @@ export default function Home() {
       link: "https://github.com/wahyuex/aplikasi-supplier",
       images: [
         "/lamongan-supplier-app.jpg"
-      ]
-    },
-    {
-      title: "Wangsa City Official Website & Company Profile",
-      client: "PT Bumi Rejo Abadi",
-      description: "Website official property company profile untuk perumahan Wangsa City di Wringinanom, Gresik. Dilengkapi galeri properti interaktif, informasi cluster (Royale & Imperiale), formulir download brosur, peta lokasi strategis, serta integrasi tombol konsultasi WhatsApp.",
-      tech: ["Next.js", "Tailwind CSS", "JavaScript", "Cloudflare"],
-      category: "Company Profile",
-      link: "https://wangsacity.com",
-      images: [
-        "/company-profile-app.jpg",
-
       ]
     },
     {
