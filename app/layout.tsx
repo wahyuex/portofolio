@@ -13,9 +13,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Rochmat Wahyu - Full Stack Developer",
-  description: "Portfolio website of Rochmat Wahyu, Full Stack Developer & Information Systems graduate from Telkom University Surabaya.",
-  keywords: ["Rochmat Wahyu", "Full Stack Developer", "Laravel", "Next.js", "Node.js", "React", "Portfolio"],
+  title: "Rochmat Wahyu Prayogi - Full Stack Developer",
+  description: "Portfolio website of Rochmat Wahyu Prayogi, Full Stack Developer & Information Systems graduate from Telkom University Surabaya.",
+  keywords: ["Rochmat Wahyu Prayogi", "Full Stack Developer", "Laravel", "Next.js", "Node.js", "React", "Portfolio"],
 };
 
 export default function RootLayout({

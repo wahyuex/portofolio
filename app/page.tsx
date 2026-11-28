@@ -161,10 +161,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           <a href="#" className="flex items-center gap-2 group">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-cyan-500/30 group-hover:scale-105 transition-transform">
-              RW
+              RWP
             </div>
             <span className="font-bold text-lg tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">
-              Rochmat Wahyu
+              Rochmat Wahyu Prayogi
             </span>
           </a>
 
@@ -273,7 +273,7 @@ export default function Home() {
           <div className="relative w-36 h-36 sm:w-44 sm:h-44 rounded-2xl overflow-hidden border-2 border-slate-700 bg-slate-900 shadow-2xl">
             <img
               src="/profile-photo.jpg"
-              alt="Rochmat Wahyu"
+              alt="Rochmat Wahyu Prayogi"
               className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
             />
           </div>
@@ -288,7 +288,7 @@ export default function Home() {
         </h1>
 
         <p className="text-lg sm:text-xl text-slate-400 max-w-2xl mb-10 leading-relaxed">
-          Halo! Saya <span className="text-white font-semibold">Rochmat Wahyu</span>. Lulusan S1 Sistem Informasi Telkom University Surabaya dengan keahlian mendalam di bidang Web & Mobile Development, Backend Architecture, serta pengelolaan database.
+          Halo! Saya <span className="text-white font-semibold">Rochmat Wahyu Prayogi</span>. Lulusan S1 Sistem Informasi Telkom University Surabaya dengan keahlian mendalam di bidang Web & Mobile Development, Backend Architecture, serta pengelolaan database.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4">
@@ -624,7 +624,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="py-10 border-t border-slate-900 bg-slate-950 text-center text-slate-500 text-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>© {new Date().getFullYear()} Rochmat Wahyu. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Rochmat Wahyu Prayogi. All rights reserved.</p>
           <p className="text-xs text-slate-600">Built with Next.js, TypeScript & Tailwind CSS</p>
         </div>
       </footer>
